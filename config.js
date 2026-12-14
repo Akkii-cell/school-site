@@ -11,4 +11,4 @@ export const ADMIN_UID = "7zm3I0O0VJV9GnSBEKmPXjbHKkq2";
 // Firebaseコンソール → プロジェクトの設定 → Cloud Messaging → ウェブプッシュ証明書 の「鍵ペア」
 export const VAPID_KEY = "BL8w83DZLi4IdtEB2AuOd-1hnH-F72hoqqqLTUy9D3HddA-LVKGyYLSxMGYVTNjGGYBQuXzpdypSn7IV5EcTtG4";
 // App Check（任意）：Firebaseコンソール → App Check → reCAPTCHA v3 の「サイトキー」を入れると有効になる。空のままなら何も起きない
-export const APPCHECK_SITE_KEY = "6Lf3z0UuAAAAAEiQRS8QkN2U99uBmOzzKKOJTbgy";
+export const APPCHECK_SITE_KEY = "6LfbJ0cuAAAAAFCt3h1HVf0mbxfaqNb25AEhdUgH";
